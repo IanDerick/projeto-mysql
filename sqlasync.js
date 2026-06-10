@@ -14,7 +14,7 @@ async function main() {
     console.log('Conectado ao mysql com sucesso!');
 
     const [rows] = await connection.execute(
-        'SELECT * FROM CLIENTES'
+        'SELECT * FROM usuarios'
     );
 
     console.log(rows);
